@@ -1,0 +1,23 @@
+1. Install Docker
+
+2. Download the image using a bash client via:
+
+curl -fsSL https://raw.githubusercontent.com/Zukizuk/composer/main/install.sh | bash
+
+...which is saved to your default home directory ~/clockit-agent, e.g. /c/Users/timot/clockit-agent
+
+
+3. update the .env file with the necessary credentials, 
+  e.g. BEARER TOKEN and USER_ID from ARMS (for me that is 678)
+
+4. Navigate to the ~/clockit-agent folder and run: 
+
+docker-compose up -d
+
+5. open your browser to: http://localhost:3000/
+
+___________________
+
+7. To update the image in the future, navigate to ~/clockit-agent
+
+./update.sh
